@@ -57,6 +57,19 @@ $curl --cacert $ES_HOME/config/certs/http_ca.crt -u elastic https://localhost:92
 }
 ```
 
+## Install and config Kibana 8.4.2
+
+Start Kibana server
+```
+$cd kibana-8.4.2
+$./bin/kibana
+
+Kibana has not been configured.
+
+Go to http://localhost:5601/?code=721869 to get started.
+```
+
+
 
 
 
