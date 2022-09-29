@@ -57,6 +57,16 @@ $curl --cacert $ES_HOME/config/certs/http_ca.crt -u elastic https://localhost:92
 }
 ```
 
+### Configuration of Elasticsearch
+
+File `config/elasticsearch.yml`
+```
+cluster.routing.allocation.disk.watermark.low: 95%
+cluster.routing.allocation.disk.watermark.high: 99%
+cluster.routing.allocation.disk.watermark.flood_stage: 99%
+```
+
+
 ## Install and config Kibana 8.4.2
 
 Start Kibana server
