@@ -59,3 +59,7 @@ GET product/_search
   }
 }
 ```
+
+## 3. Boosting score
+* [Boosting query](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-boosting-query.html)
+* [Booting query with term](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-term-query.html)
