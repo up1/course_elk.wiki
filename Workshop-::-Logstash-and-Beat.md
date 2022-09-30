@@ -50,6 +50,17 @@ filter {
 output {
   stdout {}
 }
+```
 
-
+**Output with Elasticearch 8.4.2**
+```
+output {
+  stdout {}
+  elasticsearch {
+	ssl => true
+	ssl_certificate_verification => false
+	user => "elastic"
+	password => "your password"
+  }
+}
 ```
