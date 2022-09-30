@@ -1,6 +1,11 @@
 ## Logstash
 
 ```
+$./bin/logstash -f sample.conf
+```
+
+File sample.conf
+```
 input {
   stdin {
     id => "demo01"
