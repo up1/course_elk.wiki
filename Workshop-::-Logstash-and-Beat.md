@@ -29,6 +29,11 @@ filter {
 		mutate {
 			remove_field => [ "message" ]
 		}
+		mutate {
+			convert => {
+				"age" => "integer"
+			}
+		}
 	}
 
 	if "_grokparsefailure" in [tags] {
@@ -45,5 +50,6 @@ filter {
 output {
   stdout {}
 }
+
 
 ```
