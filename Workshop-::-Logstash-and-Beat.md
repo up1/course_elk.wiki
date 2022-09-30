@@ -65,3 +65,12 @@ output {
   }
 }
 ```
+
+**Onput with Beats**
+```
+input {
+  beats {
+    port => 5044
+  }
+}
+```
