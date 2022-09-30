@@ -77,6 +77,7 @@ input {
 
 ## Filebeat
 
+File `demo01.yml`
 ```
 filebeat.inputs:
 - type: filestream
@@ -86,4 +87,9 @@ filebeat.inputs:
 
 output.logstash:
   hosts: ["127.0.0.1:5044"]
+```
+
+Run
+```
+$filebeat -e -c demo01.yml
 ```
