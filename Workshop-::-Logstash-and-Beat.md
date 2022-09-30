@@ -74,3 +74,16 @@ input {
   }
 }
 ```
+
+## Filebeat
+
+```
+filebeat.inputs:
+- type: filestream
+  id: demo_beat
+  paths:
+    - /Users/somkiat/data/slide/elasticsearch/ELK-course/software/8.4.2/filebeat-8.4.2-darwin-x86_64/demo.log
+
+output.logstash:
+  hosts: ["127.0.0.1:5044"]
+```
