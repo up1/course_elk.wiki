@@ -61,6 +61,7 @@ output {
 	ssl_certificate_verification => false
 	user => "elastic"
 	password => "your password"
+        index => "logstash-%{+yyyy.MM.dd}"
   }
 }
 ```
