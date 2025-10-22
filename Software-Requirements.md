@@ -35,3 +35,8 @@ $curl -fsSL https://elastic.co/start-local | sh
 
 ## 3. Deploy an Elasticsearch cluster
 * https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
+
+  * Download [Elasticsearch](https://www.elastic.co/downloads/elasticsearch)
+  * Download [Kibana](https://www.elastic.co/downloads/kibana)
+  * Download [Logstash](https://www.elastic.co/downloads/logstash)
+  * Download [File beats](https://www.elastic.co/beats/filebeat)
