@@ -1,4 +1,5 @@
-# Software requirments
+# Software requirements
+* [VS Code](https://code.visualstudio.com/)
 
 
 ## 1. Docker desktop in localhost
@@ -31,3 +32,6 @@ $curl -fsSL https://elastic.co/start-local | sh
   - start/stop/uninstall commands
 - Running docker compose up --wait
 ```
+
+## 3. Deploy an Elasticsearch cluster
+* https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
